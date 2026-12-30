@@ -1,0 +1,34 @@
+{
+  "schema_version": "0.1.0",
+  "specs": [
+    {
+      "id": "sydw-2026-national-a",
+      "name": "事业单位分类考试 2026 年版 A 类演示规格",
+      "exam_family": "事业单位公开招聘分类考试",
+      "year": 2026,
+      "region": "national-sample",
+      "category": "A",
+      "is_demo_fixture": true,
+      "source_ids": ["gov-sydw-outline-2026-pdf", "gov-sydw-outline-2026-hunan-page"],
+      "subjects": [
+        {
+          "id": "zhi-ce",
+          "name": "职业能力倾向测验",
+          "duration_minutes": 90,
+          "score": 150,
+          "question_type": "objective",
+          "modules": ["常识判断", "言语理解与表达", "数量关系", "判断推理", "资料分析"]
+        },
+        {
+          "id": "zong-he-ying-yong",
+          "name": "综合应用能力",
+          "duration_minutes": 120,
+          "score": 150,
+          "question_type": "subjective",
+          "modules": ["观点归纳", "资料分类", "草拟信函", "应急处理", "联络通知", "文字表达"]
+        }
+      ],
+      "routing_note": "演示中由用户显式选择 A 类。该规格不覆盖地方公告和 B-E 类。"
+    }
+  ]
+}

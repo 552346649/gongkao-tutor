@@ -1,0 +1,50 @@
+{
+  "snapshots": [
+    {
+      "source_id": "gov-sydw-outline-2026-hunan-page",
+      "url": "https://rst.hunan.gov.cn/rst/hnrsksw/c103117/c103119/202606/t20260608_33995613.html",
+      "fetched_at": "2026-12-29T16:51:49+00:00",
+      "status": 200,
+      "content_type": "text/html",
+      "sha256": "057e001935849b39096f6cc49b41ff04eb769c31e0bb20efef3eead4441793f6",
+      "path": "data/snapshots/gov-sydw-outline-2026-hunan-page-057e001935849b39.html"
+    },
+    {
+      "source_id": "deeptutor-github",
+      "url": "https://raw.githubusercontent.com/HKUDS/DeepTutor/main/README.md",
+      "fetched_at": "2026-12-29T16:51:54+00:00",
+      "status": 200,
+      "content_type": "text/plain; charset=utf-8",
+      "sha256": "3a20268199a8ef06044bdedb37f6535b89d2c2361517e8b79c713938501c2245",
+      "path": "data/snapshots/deeptutor-github-3a20268199a8ef06.txt"
+    },
+    {
+      "source_id": "kaogong-skill-github",
+      "url": "https://raw.githubusercontent.com/KeWang0622/kaogong-skill/main/README.md",
+      "fetched_at": "2026-12-29T16:51:57+00:00",
+      "status": 200,
+      "content_type": "text/plain; charset=utf-8",
+      "sha256": "051dc7023e569e52f87dd559e533707c9c1e94314d6c956f9f7219dc694b8d77",
+      "path": "data/snapshots/kaogong-skill-github-051dc7023e569e52.txt"
+    },
+    {
+      "source_id": "kaogong-school-github",
+      "url": "https://github.com/yijiejiang/kaogong-school",
+      "fetched_at": "2026-12-29T16:52:02+00:00",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "4e98e28d1c69f1257b88d1aea066625c34e055b00ee428f687210ab67ef4eb5f",
+      "path": "data/snapshots/kaogong-school-github-4e98e28d1c69f125.html"
+    },
+    {
+      "source_id": "zhiwa-about",
+      "url": "https://www.zhiwagk.com/about",
+      "fetched_at": "2026-12-29T16:52:03+00:00",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "1e9f2077e3612d1d8188dbec8b8c3b2bf893c2f076aedb195eaadbd9741c7de8",
+      "path": "data/snapshots/zhiwa-about-1e9f2077e3612d1d.html"
+    }
+  ],
+  "updated_at": "2026-12-29T16:52:57+00:00"
+}

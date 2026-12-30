@@ -1,0 +1,75 @@
+{
+  "schema_version": "0.1.0",
+  "examples": [
+    {
+      "id": "demo-a-zongying-001",
+      "spec_id": "sydw-2026-national-a",
+      "module": "观点归纳",
+      "prompt": "根据给定材料，概括基层服务窗口提升办事效率的主要做法。",
+      "materials": [
+        {
+          "id": "M1",
+          "text": "窗口整合了重复事项，群众只需提交一次材料。"
+        },
+        {
+          "id": "M2",
+          "text": "工作人员通过预约系统提前了解群众需求，并为特殊群体提供延时服务。"
+        },
+        {
+          "id": "M3",
+          "text": "办理进度通过短信同步，群众可以在线查询结果。"
+        }
+      ],
+      "demo_answer": "整合事项和材料，减少重复提交；使用预约系统提前准备，并为特殊群体提供延时服务；通过短信和在线查询公开办理进度。",
+      "feedback": {
+        "task_requirements": [
+          "概括主要做法",
+          "答案应来自材料",
+          "表达简洁并覆盖不同做法"
+        ],
+        "material_evidence": [
+          {
+            "answer_fragment": "整合事项和材料，减少重复提交",
+            "evidence_ids": [
+              "M1"
+            ],
+            "status": "covered"
+          },
+          {
+            "answer_fragment": "使用预约系统提前准备，并为特殊群体提供延时服务",
+            "evidence_ids": [
+              "M2"
+            ],
+            "status": "covered"
+          },
+          {
+            "answer_fragment": "公开办理进度",
+            "evidence_ids": [
+              "M3"
+            ],
+            "status": "covered"
+          }
+        ],
+        "coverage_status": "完整覆盖演示材料中的三类做法",
+        "rewrite_prompt": "将第一点改写为更明确的动宾结构，并保持不增加材料外信息。",
+        "score_note": "仅为结构化训练反馈，不代表官方评分。",
+        "followups": [
+          {
+            "kind": "同类再练",
+            "when": "当前会话",
+            "reason": "巩固观点归纳题型"
+          },
+          {
+            "kind": "隔天复测",
+            "when": "+1 天",
+            "reason": "检查是否形成稳定掌握"
+          }
+        ],
+        "exam_spec_id": "sydw-2026-national-a",
+        "feedback_type": "training",
+        "item_type": "subjective_training"
+      },
+      "is_original_demo": true
+    }
+  ]
+}

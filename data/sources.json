@@ -1,0 +1,74 @@
+{
+  "schema_version": "0.1.0",
+  "sources": [
+    {
+      "id": "gov-sydw-outline-2026-pdf",
+      "title": "事业单位公开招聘分类考试公共科目笔试考试大纲（2026年版）",
+      "publisher": "南昌市人民政府",
+      "published_at": "2026-02-01",
+      "url": "https://www.nc.gov.cn/ncszf/klzp1/202602/eb5ecbb99ddd4629a4c79457575ce2a5/files/%E9%99%84%E4%BB%B65%EF%BC%9A%E4%BA%8B%E4%B8%9A%E5%8D%95%E4%BD%8D%E5%85%AC%E5%BC%80%E6%8B%9B%E8%81%98%E5%88%86%E7%B1%BB%E8%80%83%E8%AF%95%E5%85%AC%E5%85%B1%E7%A7%91%E7%9B%AE%E7%AC%94%E8%AF%95%E8%80%83%E8%AF%95%E5%A4%A7%E纲（2026年版）.pdf",
+      "kind": "official_pdf",
+      "crawl_allowed": false,
+      "license_note": "官方公开考试大纲。MVP 保存链接和元数据，不复制 PDF 内容。",
+      "notes": "用于 A-E 类分类、科目、时限和分值的来源回链。"
+    },
+    {
+      "id": "gov-sydw-outline-2026-hunan-page",
+      "title": "事业单位公开招聘分类考试公共科目笔试考试大纲（2026年版）页面",
+      "publisher": "湖南省人力资源和社会保障厅",
+      "published_at": "2026-06-08",
+      "url": "https://rst.hunan.gov.cn/rst/hnrsksw/c103117/c103119/202606/t20260608_33995613.html",
+      "kind": "official_html",
+      "crawl_allowed": true,
+      "license_note": "官方公开页面。仅保存页面快照用于研究核验。",
+      "notes": "提供可抓取的官方页面入口。"
+    },
+    {
+      "id": "deeptutor-github",
+      "title": "DeepTutor 开源仓库",
+      "publisher": "HKUDS",
+      "published_at": null,
+      "url": "https://github.com/HKUDS/DeepTutor",
+      "snapshot_url": "https://raw.githubusercontent.com/HKUDS/DeepTutor/main/README.md",
+      "kind": "github_readme",
+      "crawl_allowed": true,
+      "license_note": "上游仓库标注 Apache-2.0。仅保存 README 快照。",
+      "notes": "用于适配器能力边界和上游集成说明。"
+    },
+    {
+      "id": "kaogong-skill-github",
+      "title": "kaogong-skill 公务员与事业单位 AI 备考技能",
+      "publisher": "KeWang0622",
+      "published_at": null,
+      "url": "https://github.com/KeWang0622/kaogong-skill",
+      "snapshot_url": "https://raw.githubusercontent.com/KeWang0622/kaogong-skill/main/README.md",
+      "kind": "github_readme",
+      "crawl_allowed": true,
+      "license_note": "以仓库当前 LICENSE 为准。MVP 只保存 README 快照，不复制技能文件。",
+      "notes": "用于开源领域技能的对照研究。"
+    },
+    {
+      "id": "kaogong-school-github",
+      "title": "kaogong-school 公考学习系统",
+      "publisher": "yijiejiang",
+      "published_at": null,
+      "url": "https://github.com/yijiejiang/kaogong-school",
+      "snapshot_url": "https://github.com/yijiejiang/kaogong-school",
+      "kind": "github_repo_page",
+      "crawl_allowed": true,
+      "license_note": "以仓库当前 LICENSE 为准。MVP 只保存公开仓库页面快照，不复制代码或题库。",
+      "notes": "用于开源竞品和架构参考。"
+    },
+    {
+      "id": "zhiwa-about",
+      "title": "智蛙公考关于页面",
+      "publisher": "智蛙公考",
+      "published_at": null,
+      "url": "https://www.zhiwagk.com/about",
+      "kind": "product_page",
+      "crawl_allowed": true,
+      "license_note": "第三方产品页面。仅保存公开页面快照，不复制产品内容。",
+      "notes": "用于产品场景和功能观察，不作为效果证据。"
+    }
+  ]
+}

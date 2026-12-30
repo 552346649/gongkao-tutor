@@ -1,0 +1,10 @@
+{
+  "schema_version": "0.1.0",
+  "spec_id": "sydw-2026-national-a",
+  "attempts": [
+    {"question_id":"demo-vt-001","answer":"B","correct":true,"duration_seconds":42,"error_tags":[]},
+    {"question_id":"demo-vt-003","answer":"B","correct":false,"duration_seconds":58,"error_tags":["百分比计算"]}
+  ],
+  "mastery": {"常识判断":0.75,"言语理解与表达":0.6,"数量关系":0.4,"判断推理":0.7,"资料分析":0.5},
+  "next_actions": ["复测 demo-vt-003 的百分比计算", "完成 demo-a-zongying-001 的改写任务"]
+}

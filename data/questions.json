@@ -1,0 +1,245 @@
+{
+  "schema_version": "0.1.0",
+  "questions": [
+    {
+      "id": "demo-vt-001",
+      "spec_id": "sydw-2026-national-a",
+      "module": "常识判断",
+      "prompt": "以下哪项最符合依法行政的基本要求？",
+      "options": [
+        "只要结果合理即可不受程序约束",
+        "行政行为应当有法定依据并遵守法定程序",
+        "所有行政决定都必须由公众投票",
+        "行政机关可以用内部通知替代法律法规"
+      ],
+      "answer": "B",
+      "explanation": "依法行政同时要求有法定依据并遵守法定程序。",
+      "is_original_demo": true,
+      "feedback": {
+        "answer": "B",
+        "knowledge_point": "依法行政的法定依据与程序要求",
+        "error_reason": "把结果合理误认为可以替代法定程序",
+        "next_practice": "再练 2 道行政程序判断题，并在隔天复测",
+        "exam_spec_id": "sydw-2026-national-a",
+        "feedback_type": "training",
+        "item_type": "objective_training"
+      }
+    },
+    {
+      "id": "demo-vt-002",
+      "spec_id": "sydw-2026-national-a",
+      "module": "言语理解与表达",
+      "prompt": "填入横线处最恰当的一项是：制度的生命力在于执行，执行的关键在于____。",
+      "options": [
+        "形式统一",
+        "责任落实",
+        "口号响亮",
+        "材料丰富"
+      ],
+      "answer": "B",
+      "explanation": "执行需要明确责任并落实到位。",
+      "is_original_demo": true,
+      "feedback": {
+        "answer": "B",
+        "knowledge_point": "执行中的责任落实",
+        "error_reason": "只关注制度表述，没有抓住执行条件",
+        "next_practice": "再练 2 道主旨与逻辑填空题",
+        "exam_spec_id": "sydw-2026-national-a",
+        "feedback_type": "training",
+        "item_type": "objective_training"
+      }
+    },
+    {
+      "id": "demo-vt-003",
+      "spec_id": "sydw-2026-national-a",
+      "module": "数量关系",
+      "prompt": "某单位有 120 名职工，其中 25% 参加培训。参加培训的职工有多少名？",
+      "options": [
+        "20",
+        "25",
+        "30",
+        "35"
+      ],
+      "answer": "C",
+      "explanation": "120×25%=30。",
+      "is_original_demo": true,
+      "feedback": {
+        "answer": "C",
+        "knowledge_point": "百分数基础计算",
+        "error_reason": "把百分数直接当作绝对数",
+        "next_practice": "再练 2 道比例计算题",
+        "exam_spec_id": "sydw-2026-national-a",
+        "feedback_type": "training",
+        "item_type": "objective_training"
+      }
+    },
+    {
+      "id": "demo-vt-004",
+      "spec_id": "sydw-2026-national-a",
+      "module": "判断推理",
+      "prompt": "如果所有 A 都是 B，且所有 B 都是 C，那么以下判断必然正确的是？",
+      "options": [
+        "所有 C 都是 A",
+        "所有 A 都是 C",
+        "没有 A 是 C",
+        "部分 C 不是 B"
+      ],
+      "answer": "B",
+      "explanation": "集合包含关系 A⊆B⊆C，因此 A⊆C。",
+      "is_original_demo": true,
+      "feedback": {
+        "answer": "B",
+        "knowledge_point": "集合传递关系",
+        "error_reason": "混淆包含关系的方向",
+        "next_practice": "再练 2 道集合关系判断题",
+        "exam_spec_id": "sydw-2026-national-a",
+        "feedback_type": "training",
+        "item_type": "objective_training"
+      }
+    },
+    {
+      "id": "demo-vt-005",
+      "spec_id": "sydw-2026-national-a",
+      "module": "资料分析",
+      "prompt": "某项目第一季度完成 80 件，第二季度完成 100 件。第二季度比第一季度增长多少？",
+      "options": [
+        "20%",
+        "25%",
+        "80%",
+        "125%"
+      ],
+      "answer": "B",
+      "explanation": "增长率=(100-80)/80=25%。",
+      "is_original_demo": true,
+      "feedback": {
+        "answer": "B",
+        "knowledge_point": "增长率计算",
+        "error_reason": "分母误用第二季度数值",
+        "next_practice": "再练 2 道增长率题",
+        "exam_spec_id": "sydw-2026-national-a",
+        "feedback_type": "training",
+        "item_type": "objective_training"
+      }
+    },
+    {
+      "id": "demo-vt-006",
+      "spec_id": "sydw-2026-national-a",
+      "module": "常识判断",
+      "prompt": "公共政策评估中，比较政策实施前后同一指标的变化，主要关注的是？",
+      "options": [
+        "政策目标与结果之间的关系",
+        "文件排版是否统一",
+        "会议次数是否增加",
+        "参与人员职务高低"
+      ],
+      "answer": "A",
+      "explanation": "政策评估需要比较目标、过程与结果。",
+      "is_original_demo": true,
+      "feedback": {
+        "answer": "A",
+        "knowledge_point": "公共政策评估",
+        "error_reason": "把过程性指标当作政策结果",
+        "next_practice": "再练 2 道政策评估概念题",
+        "exam_spec_id": "sydw-2026-national-a",
+        "feedback_type": "training",
+        "item_type": "objective_training"
+      }
+    },
+    {
+      "id": "demo-vt-007",
+      "spec_id": "sydw-2026-national-a",
+      "module": "言语理解与表达",
+      "prompt": "下列句子中，表达最准确的是？",
+      "options": [
+        "该方案大约完全解决了问题",
+        "通过优化流程，群众办理时间明显缩短",
+        "由于天气晴朗，所以所有工作必然成功",
+        "这项措施具有不可避免的偶然性"
+      ],
+      "answer": "B",
+      "explanation": "B 项语义明确，搭配自然。",
+      "is_original_demo": true,
+      "feedback": {
+        "answer": "B",
+        "knowledge_point": "语句准确性",
+        "error_reason": "忽略词语搭配和逻辑关系",
+        "next_practice": "再练 2 道病句辨析题",
+        "exam_spec_id": "sydw-2026-national-a",
+        "feedback_type": "training",
+        "item_type": "objective_training"
+      }
+    },
+    {
+      "id": "demo-vt-008",
+      "spec_id": "sydw-2026-national-a",
+      "module": "数量关系",
+      "prompt": "某任务由甲单独完成需 6 天，乙单独完成需 3 天。两人合作完成需几天？",
+      "options": [
+        "1 天",
+        "2 天",
+        "3 天",
+        "4 天"
+      ],
+      "answer": "B",
+      "explanation": "合作效率为1/6+1/3=1/2，因此需要2天。",
+      "is_original_demo": true,
+      "feedback": {
+        "answer": "B",
+        "knowledge_point": "工程问题合作效率",
+        "error_reason": "忘记先合并单位时间效率",
+        "next_practice": "再练 2 道工程合作题",
+        "exam_spec_id": "sydw-2026-national-a",
+        "feedback_type": "training",
+        "item_type": "objective_training"
+      }
+    },
+    {
+      "id": "demo-vt-009",
+      "spec_id": "sydw-2026-national-a",
+      "module": "判断推理",
+      "prompt": "找出数列 2，4，8，16，____ 的下一项。",
+      "options": [
+        "18",
+        "24",
+        "32",
+        "36"
+      ],
+      "answer": "C",
+      "explanation": "每一项是前一项的 2 倍。",
+      "is_original_demo": true,
+      "feedback": {
+        "answer": "C",
+        "knowledge_point": "等比数列识别",
+        "error_reason": "没有识别相邻项的倍数关系",
+        "next_practice": "再练 2 道数列规律题",
+        "exam_spec_id": "sydw-2026-national-a",
+        "feedback_type": "training",
+        "item_type": "objective_training"
+      }
+    },
+    {
+      "id": "demo-vt-010",
+      "spec_id": "sydw-2026-national-a",
+      "module": "资料分析",
+      "prompt": "某部门预算从 200 万元增加到 230 万元，增加额占原预算的比例是多少？",
+      "options": [
+        "10%",
+        "15%",
+        "20%",
+        "30%"
+      ],
+      "answer": "B",
+      "explanation": "增加额为30万元，30/200=15%。",
+      "is_original_demo": true,
+      "feedback": {
+        "answer": "B",
+        "knowledge_point": "增长比例",
+        "error_reason": "把增加额与新预算相除",
+        "next_practice": "再练 2 道比重和增长率题",
+        "exam_spec_id": "sydw-2026-national-a",
+        "feedback_type": "training",
+        "item_type": "objective_training"
+      }
+    }
+  ]
+}

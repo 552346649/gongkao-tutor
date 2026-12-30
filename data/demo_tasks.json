@@ -1,0 +1,16 @@
+{
+  "schema_version": "0.1.0",
+  "plan_id": "demo-plan-7d-a",
+  "spec_id": "sydw-2026-national-a",
+  "timezone": "Asia/Shanghai",
+  "is_demo_fixture": true,
+  "tasks": [
+    {"day":1,"title":"完成职测基线","items":["demo-vt-001","demo-vt-002","demo-vt-003"]},
+    {"day":2,"title":"练习判断与资料分析","items":["demo-vt-004","demo-vt-005"]},
+    {"day":3,"title":"完成综应观点归纳","items":["demo-a-zongying-001"]},
+    {"day":4,"title":"复盘职测错因","items":["demo-vt-006","demo-vt-007"]},
+    {"day":5,"title":"同类再练","items":["demo-vt-008","demo-vt-009"]},
+    {"day":6,"title":"隔天复测准备","items":["demo-vt-010","demo-a-zongying-001"]},
+    {"day":7,"title":"周复盘与下周调整","items":["demo-vt-003","demo-vt-005"]}
+  ]
+}
