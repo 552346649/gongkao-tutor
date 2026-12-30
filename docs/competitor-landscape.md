@@ -1,4 +1,4 @@
-# 事业单位备考 Agent 竞品与开源项目对比
+# GongkaoTutor 竞品与开源项目对比
 
 本表只依据公开仓库 README、公开产品页面和本地快照整理。它用于确定 MVP 的差异化方向，不代表第三方产品的效果评测。抓取日期以 `data/snapshots/index.json` 为准。
 
